@@ -1,0 +1,29 @@
+﻿Algoritmo;Métrica;Média;Desvio padrão
+First Fit;Processos alocados;179,2800;4,8515
+First Fit;Processos descartados;20,7200;4,8515
+First Fit;Taxa de sucesso (%);89,6400;2,4257
+First Fit;Ocupação média da memória (%);59,2680;3,7732
+First Fit;Blocos livres (média);9,9316;0,7820
+First Fit;Maior bloco livre (média);276,3347;38,8154
+First Fit;Blocos examinados por tentativa;19,1499;1,5114
+Next Fit;Processos alocados;179,2100;4,6608
+Next Fit;Processos descartados;20,7900;4,6608
+Next Fit;Taxa de sucesso (%);89,6050;2,3304
+Next Fit;Ocupação média da memória (%);58,5327;3,4809
+Next Fit;Blocos livres (média);10,2794;0,8555
+Next Fit;Maior bloco livre (média);187,8131;25,2789
+Next Fit;Blocos examinados por tentativa;9,0632;1,3531
+Best Fit;Processos alocados;180,3300;4,7313
+Best Fit;Processos descartados;19,6700;4,7313
+Best Fit;Taxa de sucesso (%);90,1650;2,3656
+Best Fit;Ocupação média da memória (%);60,5219;3,9034
+Best Fit;Blocos livres (média);9,7762;0,7633
+Best Fit;Maior bloco livre (média);278,0790;39,0610
+Best Fit;Blocos examinados por tentativa;30,7630;1,9016
+Worst Fit;Processos alocados;177,2300;4,4355
+Worst Fit;Processos descartados;22,7700;4,4355
+Worst Fit;Taxa de sucesso (%);88,6150;2,2178
+Worst Fit;Ocupação média da memória (%);55,3291;3,3040
+Worst Fit;Blocos livres (média);10,2592;0,7250
+Worst Fit;Maior bloco livre (média);168,0507;18,4956
+Worst Fit;Blocos examinados por tentativa;29,8534;1,7720

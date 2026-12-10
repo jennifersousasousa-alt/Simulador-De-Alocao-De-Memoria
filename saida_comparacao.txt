@@ -1,0 +1,49 @@
+
+COMPARAÇÃO DOS ALGORITMOS DE ALOCAÇÃO DE MEMÓRIA
+Memória: 1000 unidades | Duração: 100 s | Execuções por algoritmo: 100 | Sementes: 43 a 142
+
+MÉDIAS DAS EXECUÇÕES
+--------------------------------------------------------------------------------------------
+Métrica                                        First Fit    Next Fit    Best Fit   Worst Fit
+--------------------------------------------------------------------------------------------
+Processos alocados                                179,28      179,21      180,33      177,23
+Processos descartados                              20,72       20,79       19,67       22,77
+Taxa de sucesso (%)                                89,64       89,61       90,17       88,62
+Ocupação média da memória (%)                      59,27       58,53       60,52       55,33
+Blocos livres (média)                               9,93       10,28        9,78       10,26
+Maior bloco livre (média)                         276,33      187,81      278,08      168,05
+Blocos examinados por tentativa                    19,15        9,06       30,76       29,85
+
+DESVIOS PADRÃO DAS EXECUÇÕES
+--------------------------------------------------------------------------------------------
+Métrica                                        First Fit    Next Fit    Best Fit   Worst Fit
+--------------------------------------------------------------------------------------------
+Processos alocados                                  4,85        4,66        4,73        4,44
+Processos descartados                               4,85        4,66        4,73        4,44
+Taxa de sucesso (%)                                 2,43        2,33        2,37        2,22
+Ocupação média da memória (%)                       3,77        3,48        3,90        3,30
+Blocos livres (média)                               0,78        0,86        0,76        0,73
+Maior bloco livre (média)                          38,82       25,28       39,06       18,50
+Blocos examinados por tentativa                     1,51        1,35        1,90        1,77
+
+MELHOR ALGORITMO EM CADA MÉTRICA (pela média)
+--------------------------------------------------------------------------------------------
+Processos alocados                          Best Fit (180,33)
+Processos descartados                       Best Fit (19,67)
+Taxa de sucesso (%)                         Best Fit (90,17)
+Ocupação média da memória (%)               Best Fit (60,52)
+Blocos livres (média)                       Best Fit (9,78)
+Maior bloco livre (média)                   Best Fit (278,08)
+Blocos examinados por tentativa             Next Fit (9,06)
+
+FRAGMENTAÇÃO EXTERNA NOS MOMENTOS DE DESCARTE
+--------------------------------------------------------------------------------------------
+Métrica                                        First Fit    Next Fit    Best Fit   Worst Fit
+--------------------------------------------------------------------------------------------
+Total de descartes                               2072,00     2079,00     1967,00     2277,00
+Tamanho médio do processo descartado               41,55       41,84       41,36       42,40
+Memória livre total no descarte (média)           167,71      184,27      141,95      247,23
+Maior bloco livre no descarte (média)              31,86       32,68       31,70       33,56
+Descartes com memória livre suficiente (%)        100,00      100,00       99,95      100,00
+
+Arquivos gerados: resumo.csv e execucoes.csv
